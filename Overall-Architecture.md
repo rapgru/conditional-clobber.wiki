@@ -2,9 +2,12 @@
 
 The App is a webapp built with vue.js and compiled into native (android and iOS) apps with cordova. The main components are:
 
-- **Vue Router** with several views
-- **Vuex** managing the app's state and persistence and calls to 'backend'
-- **Services** for intensive operations or modular/decoupled software parts
+- **Vue Router**
+  with several views
+- **Vuex**
+  managing the app's state and persistence and calls to 'backend'
+- **Services**
+  for intensive operations or modular/decoupled software parts
 
 Weather data is fetched from the *DarkSky Weather API*.
 
