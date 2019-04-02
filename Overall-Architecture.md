@@ -1,11 +1,12 @@
 # Overall Software Architecture
 
-The App is a webapp build with vue.js, and built into native apps with cordova. The main components are:
+The App is a webapp built with vue.js and compiled into native (android and iOS) apps with cordova. The main components are:
 
-- Vue Router with several views
-- Vuex managing the state and calls to 'backend'
-- Services for intensive operations or modular/decoupled software parts
-- DarkSky Weather API
+- **Vue Router** with several views
+- **Vuex** managing the app's state and persistence and calls to 'backend'
+- **Services** for intensive operations or modular/decoupled software parts
+
+Weather data is fetched from the *DarkSky Weather API*.
 
 ## Overview
 
