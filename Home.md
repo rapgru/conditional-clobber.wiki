@@ -14,4 +14,4 @@ Welcome to the conditional-clobber wiki!
 - Data Structures
   - [[Weather Forecast]]
   - [[Image as JS Object]]
-- Settings
+- [[Settings]]
