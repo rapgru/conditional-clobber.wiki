@@ -1,4 +1,5 @@
 This page explains the uniform design and the parts all services shall have.
+
 Note: mind the difference between a _service function_ and a real function.
 
 # General
