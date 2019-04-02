@@ -43,3 +43,26 @@ Essentially there are the following branches:
 - `master` for a more or less stable status of the software
 
 The development of vuex and central parts of the software like vue router happens directly on `development`. Theoretically, each view can be tested without a ready vuex setup. But to enable testing them visually in a browser by starting the complete webapp, a minimal vuex implementation must be on `development` before the `<view_name>` branches are created. Also, all view files (`<view_name>.vue`) must exist in `development` (they may be empty)
+
+# Names
+
+## Services
+
+| Display Name | Name |
+| - | - |
+| Machine Learning Service | ml-service |
+| Picture Renderer Service | picture-service |
+
+## Views
+
+| Display Name | Name |
+| - | - |
+| Settings | settings |
+| Main | main |
+| Travel | travel |
+| Impressum | impressum |
+| Introduction | intro |
+
+## Components
+
+Names for components can be choosed individually.
