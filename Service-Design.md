@@ -15,7 +15,7 @@ Each Service needs to conform to several specifications and conventions.
 
 ## General Conventions
 
-- Services are named `<something>.js` and placed into the project's [[project structure|ProjectStructure]] accordingly
+- Services are named `<something>.js` and placed into the project's [[project structure|Project Structure]] accordingly
 - In a service file you can use module imports.
 - Services are completely decoupled and have no dependencies<br>Example for a dependency: ServiceA needs the implementation of ServiceB to work correctly
 - Services are developed in their own branches - according to the [[project structure|Project Structure]]
