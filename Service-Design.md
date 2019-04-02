@@ -32,6 +32,8 @@ It can be executed by the service. Note that a _service function_ isn't a ready 
 
 Contentwise, contracts are a list of _service functions_ with a specification of both arguments and return value for each _service function_. Expected and returned data types must also be declared for each _service function_. For larger data structures used across the whole application, a contract can point to a data structure/format defined in a additional specification.
 
+A contract specification document **must** contain a document history.
+
 ### _Service Functions_ in Code
 
 The base unit of contracts are _service functions_.
