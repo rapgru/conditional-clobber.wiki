@@ -4,6 +4,7 @@
 .
 +-- public
 +-- src            <= holds webapp source
+|   +-- assets            <= contains all assets of the webapp
 |   +-- services            <= contains all service files
 |   |   +-- <service_name>
 |   |   |   +-- <service_name>.js
