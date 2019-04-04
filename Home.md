@@ -2,6 +2,8 @@
 
 Welcome to the conditional-clobber wiki!
 
+- [[Resources]]
+
 ## Application Design
 - [[Overall Architecture|Overall Architecture]]
 - [[Service Design|Service Design]]
