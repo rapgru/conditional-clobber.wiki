@@ -31,6 +31,7 @@
 |   |   +-- views            <= contains component for the different views unit tests
 |   |   |   +-- <view_name>
 |   |   |   |   +-- <component_name>.spec.js
+|   |   +-- vuex            <= contains tests for central vuex actions
 +-- wiki_data
 ```
 # Branches
