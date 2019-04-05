@@ -1,5 +1,7 @@
 # Module General
 
+Real module name: `general`
+
 ## Weather Forecast
 
 The weather forecast is based on informations from the DarkSky API. The following describes how the data gets stored in Vuex states.
