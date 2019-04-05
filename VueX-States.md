@@ -2,6 +2,14 @@
 
 ## Weather Forecast
 
+The weather forecast is based on informations from the DarkSky API.
+ 
+There are a few things to note first:
+* The given time is based on the Unix time.
+* If the precipitation percentage is 0, the precipitation type will be undefined.
+* A midday object consists of the 12th element of the "hourly" array.
+* A daily object consists of the first element of the "daily" array.
+
 Root:
 ```javascript
 weather: {
@@ -14,9 +22,29 @@ weather: {
 CurrentObj:
 ```javascript
 {
+  time: Number,
+  summary: String,
   temperature: Number,
   windSpeed: Number,
-  rainPercentage: Number,
+  precipIntensity: Number,
+  precipPercentage: Number,
+  precipType: String,
+  icon: String,
+  nearestStorm: Number
+}
+```
+
+MiddayObj:
+```javascript
+{
+  time: Number,
+  summary: String,
+  temperature: Number,
+  windSpeed: Number,
+  precipIntensity: Number,
+  precipPercentage: Number,
+  precipType: String
+  cloudCover: Number
   icon: String,
 }
 ```
@@ -24,19 +52,16 @@ CurrentObj:
 DailyObj:
 ```javascript
 {
-  temperature: Number,
+  time: Number,
+  summary: String,
+  temperatureHigh: Number,
+  temperatureHighTime: Number,
+  temperatureLow: Number,
+  temperatureLowTime: Number,
   windSpeed: Number,
-  rainPercentage: Number,
-  icon: String,
-}
-```
-
-MiddayObj:
-```javascript
-{
-  temperature: Number,
-  windSpeed: Number,
-  rainPercentage: Number,
+  precipIntensity: Number,
+  precipPercentage: Number,
+  precipType: String,
   icon: String,
 }
 ```
