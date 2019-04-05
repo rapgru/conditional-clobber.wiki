@@ -2,7 +2,7 @@
 
 ## Weather Forecast
 
-The weather forecast is based on informations from the DarkSky API.
+The weather forecast is based on informations from the DarkSky API. The following describes how the data gets stored in Vuex states.
  
 There are a few things to note first:
 * The given time is based on the Unix time.
