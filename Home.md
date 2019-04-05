@@ -14,7 +14,6 @@ Welcome to the conditional-clobber wiki!
   - [[Machine Learning Service]]
   - [[Picture Renderer Service]]
 - Data Structures
-  - [[Weather Forecast]]
-  - [[Image as JS Object]]
+  - [[VueX states]]
 - [[SVG Specification]]
 - [[Settings]]
