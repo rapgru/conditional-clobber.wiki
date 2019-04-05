@@ -14,6 +14,6 @@ Welcome to the conditional-clobber wiki!
   - [[Machine Learning Service]]
   - [[Picture Renderer Service]]
 - Data Structures
-  - [[VueX states]]
+  - [[VueX States]]
 - [[SVG Specification]]
 - [[Settings]]
