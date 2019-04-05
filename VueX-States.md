@@ -6,7 +6,7 @@ The weather forecast is based on informations from the DarkSky API. The followin
  
 There are a few things to note first:
 * The given time is based on the Unix time.
-* If the precipitation percentage is 0, the precipitation type will be undefined.
+* If the precipitation percentage is 0, there will be no precipitation type, so it will be undefined.
 * A midday object consists of the 12th element of the "hourly" array.
 * A daily object consists of the first element of the "daily" array.
 
