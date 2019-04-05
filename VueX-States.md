@@ -43,9 +43,9 @@ MiddayObj:
   windSpeed: Number,
   precipIntensity: Number,
   precipPercentage: Number,
-  precipType: String
-  cloudCover: Number
-  icon: String,
+  precipType: String,
+  cloudCover: Number,
+  icon: String
 }
 ```
 
@@ -62,6 +62,6 @@ DailyObj:
   precipIntensity: Number,
   precipPercentage: Number,
   precipType: String,
-  icon: String,
+  icon: String
 }
 ```
