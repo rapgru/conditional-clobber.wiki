@@ -6,6 +6,7 @@ Root:
 ```javascript
 weather: {
   current: CurrentObj,
+  midday: MiddayObj,
   daily: DailyObj,
 }
 ```
@@ -13,9 +14,9 @@ weather: {
 CurrentObj:
 ```javascript
 {
-  temperature: Double,
-  windSpeed: Double,
-  rainPercentage: Double,
+  temperature: Number,
+  windSpeed: Number,
+  rainPercentage: Number,
   icon: String,
 }
 ```
@@ -23,9 +24,19 @@ CurrentObj:
 DailyObj:
 ```javascript
 {
-  temperature: Double,
-  windSpeed: Double,
-  rainPercentage: Double,
+  temperature: Number,
+  windSpeed: Number,
+  rainPercentage: Number,
+  icon: String,
+}
+```
+
+MiddayObj:
+```javascript
+{
+  temperature: Number,
+  windSpeed: Number,
+  rainPercentage: Number,
   icon: String,
 }
 ```
