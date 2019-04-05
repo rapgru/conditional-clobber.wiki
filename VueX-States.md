@@ -44,8 +44,8 @@ MiddayObj:
   precipIntensity: Number,
   precipPercentage: Number,
   precipType: String,
-  cloudCover: Number,
-  icon: String
+  icon: String,
+  cloudCover: Number
 }
 ```
 
