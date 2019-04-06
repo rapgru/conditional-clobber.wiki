@@ -7,10 +7,10 @@ mutations: {
     currently: {
       // Mutations
     },
-    daily: {
+    midday: {
       // Mutations
     },
-    midday: {
+    daily: {
       // Mutations
     },
   },
