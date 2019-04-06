@@ -1,12 +1,27 @@
 # Weather Mutations
 
-The following describes how a mutations for one of the weather states looks like:
-
+The tree for all weather mutations looks like the following:
 ```javascript
 mutations: {
-  set<attribute>(state, <attribute>) {
-    state.weather.<time>.<attribute> = <attribute>;
+  weather: {
+    currently: {
+      // Mutations
+    },
+    daily: {
+      // Mutations
+    },
+    midday: {
+      // Mutations
+    },
   },
+},
+```
+
+The following describes how a mutation for one of the weather states looks like:
+
+```javascript
+set<attribute>(state, <attribute>) {
+  state.weather.<time>.<attribute> = <attribute>;
 },
 ```
 
