@@ -15,6 +15,7 @@ Welcome to the conditional-clobber wiki!
   - [[Picture Renderer Service]]
 - Data Structures
   - [[Vuex States]]
+  - [[Vuex Mutations]]
   - [[Vuex Actions]]
 - [[SVG Specification]]
 - [[Settings]]
