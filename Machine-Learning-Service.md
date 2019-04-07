@@ -1,10 +1,17 @@
-# Decription
+# ML Service Contract 1.0
 
-The ML Service shall 'calculate' a profound prediction of clothes for a given day with given weather conditions.
+Version history:
+| Version | Description |
+| - | - |
+|  |  |
 
-# Service Functions
+## Decription
 
-## predictClothing
+The ML Service shall 'calculate' a profound prediction of clothes for a given day with given weather conditions. Ideally this prediction is based on Machine Learning altough using ML isn't mandatory.
+
+## Service Functions
+
+### predictClothing
 
 This service function resembles the main responsibility of this service. Its name is 'predictClothing', it takes one argument with type `DailyObj` and returns the type `Prediction`.
 
