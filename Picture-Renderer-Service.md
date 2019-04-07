@@ -1,4 +1,4 @@
-# ML Service Contract 1.0
+# Picture Renderer Service Contract 1.0
 
 Version of this contract: 1.0
 
