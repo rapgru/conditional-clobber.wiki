@@ -17,3 +17,5 @@ In code it shall be defined as:
 function renderPrediction(prediction: Prediction) { ... }
 ```
 With return value conforming to the structure of `SVGImage` type.
+
+This service function must throw an error if the argument has the wrong data type!
