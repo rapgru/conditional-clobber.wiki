@@ -1,9 +1,6 @@
 # ML Service Contract 1.0
 
-Version history:
-| Version | Description |
-| - | - |
-|  |  |
+Version of this contract: 1.0
 
 ## Decription
 
