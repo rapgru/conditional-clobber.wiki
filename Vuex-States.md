@@ -67,3 +67,14 @@ DailyObj:
   icon: String
 }
 ```
+# Prediction
+
+## Current Prediction
+
+Root:
+```javascript
+currentPrediction: {
+  
+}
+```
+
