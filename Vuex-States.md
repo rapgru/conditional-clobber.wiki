@@ -74,7 +74,24 @@ DailyObj:
 Root:
 ```javascript
 currentPrediction: {
-  
+  avatar: Avatar,
+  clothes: [Clothing]
 }
 ```
+
+Avatar:
+```javascript
+{
+  gender: "male" | "female",
+  hair: String (name of hair svg),
+  skin: String
+}
+
+Clothing:
+```javascript
+{
+  name: String
+}
+```
+
 
