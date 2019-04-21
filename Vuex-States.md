@@ -86,6 +86,7 @@ Avatar:
   hair: String (name of hair svg),
   skin: String
 }
+```
 
 Clothing:
 ```javascript
