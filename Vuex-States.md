@@ -95,4 +95,14 @@ Clothing:
 }
 ```
 
+## Rendered Picture
+
+This state contains a rendered svg picture as 
+
+Root:
+```javascript
+renderedPicture: {
+  svg: String
+}
+```
 
