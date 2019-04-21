@@ -11,6 +11,7 @@ There are a few things to note first:
 * If the precipitation percentage is 0, there will be no precipitation type, so it will be undefined.
 * A midday object consists of the 12th element of the "hourly" array.
 * A daily object consists of the first element of the "daily" array.
+* The raw object contains the full DarkSky Response
 
 Root:
 ```javascript
@@ -18,6 +19,7 @@ weather: {
   current: CurrentObj,
   midday: MiddayObj,
   daily: DailyObj,
+  raw: JSON
 }
 ```
 
