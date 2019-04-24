@@ -9,66 +9,13 @@ The weather forecast is based on informations from the DarkSky API. The followin
 There are a few things to note first:
 * The given time is based on the Unix time.
 * If the precipitation percentage is 0, there will be no precipitation type, so it will be undefined.
-* A midday object consists of the 12th element of the "hourly" array.
-* A daily object consists of the first element of the "daily" array.
 * The raw object contains the full DarkSky Response
 
 Root:
 ```javascript
-weather: {
-  current: CurrentObj,
-  midday: MiddayObj,
-  daily: DailyObj,
-  raw: JSON
-}
+weather: JSON,
 ```
 
-CurrentObj:
-```javascript
-{
-  time: Number,
-  summary: String,
-  temperature: Number,
-  windSpeed: Number,
-  precipIntensity: Number,
-  precipPercentage: Number,
-  precipType: String,
-  icon: String,
-  nearestStorm: Number
-}
-```
-
-MiddayObj:
-```javascript
-{
-  time: Number,
-  summary: String,
-  temperature: Number,
-  windSpeed: Number,
-  precipIntensity: Number,
-  precipPercentage: Number,
-  precipType: String,
-  icon: String,
-  cloudCover: Number
-}
-```
-
-DailyObj:
-```javascript
-{
-  time: Number,
-  summary: String,
-  temperatureHigh: Number,
-  temperatureHighTime: Number,
-  temperatureLow: Number,
-  temperatureLowTime: Number,
-  windSpeed: Number,
-  precipIntensity: Number,
-  precipPercentage: Number,
-  precipType: String,
-  icon: String
-}
-```
 # Prediction
 
 ## Current Prediction
