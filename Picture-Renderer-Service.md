@@ -27,4 +27,4 @@ To avoid graphical bugs it is necessary to follow this order:
 prediction = ['body', 'lowerbody', 'shoes', 'upperbody', 'gloves', 'jacket', 'hair', 'headgear'];
 ```
 
-
+In the future there will also be a list of incompatible svgs. Combining these will definitely lead to graphical bugs.
