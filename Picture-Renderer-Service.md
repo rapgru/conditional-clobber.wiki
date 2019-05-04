@@ -14,8 +14,17 @@ This service function resembles the main responsibility of this service. Its nam
 
 In code it shall be defined as:
 ```
-function renderPrediction(prediction: Prediction) { ... }
+function renderPrediction(prediction[]) { ... }
 ```
-With return value conforming to the structure of `SVGImage` type.
-
+With return value conforming to the structure of `SVGImage` type. 
 This service function must throw an error if the argument has the wrong data type!
+
+The argument prediction consists of an array of strings. Every String is the name of an SVG file.
+Note that SVG files are getting combined in the same sequence, as they are written into the array.
+To avoid graphical bugs it is necessary to follow this order:
+
+```
+prediction = ['body', 'lowerbody', 'shoes', 'upperbody', 'gloves', 'jacket', 'hair', 'headgear'];
+```
+
+
